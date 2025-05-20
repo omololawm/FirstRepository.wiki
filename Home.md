@@ -40,7 +40,6 @@ You can even go as far as adding html code into your markdown. ChatGPT may be ab
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 
-
 https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/wiki/This-is-My-First-Page-Here
 
 
@@ -55,6 +54,8 @@ Here comes my text. The next one is a set of steps:
 1. Step 1.
 2. Step 2....
 
+
+### Email link sample
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
 * 1. 1. 1. 
 1. 
@@ -75,8 +76,17 @@ Tables in the wiki:
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+## Linking Youtube Video
+
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
          <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
+
+
+
+
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
